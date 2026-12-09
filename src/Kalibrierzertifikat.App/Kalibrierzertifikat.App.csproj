@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>VQC_Kalibrierzertifikat</AssemblyName>
+    <RootNamespace>Kalibrierzertifikat.App</RootNamespace>
+    <Product>VQC-Kalibrierzertifikat</Product>
+    <Company>ID Engineering</Company>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+
+  <!-- Auslieferung: eine einzelne EXE inkl. .NET-Laufzeit, läuft ohne Installation (z. B. vom USB-Stick) -->
+  <PropertyGroup>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\Kalibrierzertifikat.Core\Kalibrierzertifikat.Core.csproj" />
+    <ProjectReference Include="..\Kalibrierzertifikat.Pdf\Kalibrierzertifikat.Pdf.csproj" />
+  </ItemGroup>
+
+</Project>

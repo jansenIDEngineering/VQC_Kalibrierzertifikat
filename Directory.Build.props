@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- PDB-Infos in die DLL/EXE einbetten, damit beim Publish nur die EXE entsteht -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+</Project>

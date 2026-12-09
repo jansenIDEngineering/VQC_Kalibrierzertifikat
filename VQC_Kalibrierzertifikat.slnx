@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kalibrierzertifikat.App/Kalibrierzertifikat.App.csproj" />
+    <Project Path="src/Kalibrierzertifikat.Core/Kalibrierzertifikat.Core.csproj" />
+    <Project Path="src/Kalibrierzertifikat.Pdf/Kalibrierzertifikat.Pdf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kalibrierzertifikat.Core.Tests/Kalibrierzertifikat.Core.Tests.csproj" />
+  </Folder>
+</Solution>

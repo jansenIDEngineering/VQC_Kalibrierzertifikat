@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\logo.png" LogicalName="Kalibrierzertifikat.Pdf.logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Kalibrierzertifikat.Core\Kalibrierzertifikat.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Bewusst 6.2.4: letzte Version unter MIT-Lizenz. Ab 6.5.0 AGPL-3.0 bzw. kostenpflichtige Lizenz (Lizenzprüfung zur Laufzeit). Nicht ohne Lizenzklärung aktualisieren! -->
+    <PackageReference Include="PDFsharp-MigraDoc" Version="[6.2.4]" />
+    <!-- Transitive Abhängigkeit von PDFsharp auf eine Version ohne bekannte Sicherheitslücken anheben -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
+  </ItemGroup>
+
+</Project>
